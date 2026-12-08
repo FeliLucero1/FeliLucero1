@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="Player card: Software Engineer at Clarolab, on loan to ConductorOne. Special trait: builds the AI tooling the team runs on. 2026 activity: 58% code review, 22% commits, 20% pull requests, 0% issues.">
+  <title>Player card</title>
+  <defs>
+    <clipPath id="c"><rect width="1200" height="330" rx="18"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0810"/>
+      <stop offset="1" stop-color="#1a0f12"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b4481a"/>
+      <stop offset="1" stop-color="#f0a050"/>
+    </linearGradient>
+    <style>
+      .lbl { font: 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 2.5px; fill: #7d6f80; }
+      .val { font: 18px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #f3e6c8; }
+      .sub { font: italic 15px Georgia, 'Times New Roman', serif; fill: #c9b48a; }
+      .head { font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 3px; fill: #e8873a; }
+      .num { font: 30px Georgia, 'Times New Roman', serif; fill: #f3e6c8; }
+      .fill { transform-box: fill-box; transform-origin: left center; animation: grow 1.6s cubic-bezier(.2,.8,.2,1) both; }
+      .d1 { animation-delay: .15s } .d2 { animation-delay: .3s } .d3 { animation-delay: .45s }
+      @keyframes grow { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+      @media (prefers-reduced-motion: reduce) { .fill { animation: none } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#c)">
+    <rect width="1200" height="330" fill="url(#bg)"/>
+
+    <!-- left: ficha -->
+    <text x="56" y="58" class="head">PLAYER PROFILE</text>
+
+    <text x="56" y="104" class="lbl">POSITION</text>
+    <text x="56" y="128" class="val">Software Engineer</text>
+    <text x="56" y="150" class="sub">connectors &amp; integrations</text>
+
+    <text x="56" y="196" class="lbl">CLUB</text>
+    <text x="56" y="220" class="val">Clarolab</text>
+    <text x="56" y="242" class="sub">on loan to ConductorOne</text>
+
+    <text x="320" y="104" class="lbl">STRONG FOOT</text>
+    <text x="320" y="128" class="val">Go</text>
+    <text x="320" y="150" class="sub">where the Baton connectors live</text>
+
+    <text x="320" y="196" class="lbl">ACADEMY</text>
+    <text x="320" y="220" class="val">UNNOBA</text>
+    <text x="320" y="242" class="sub">Computer Engineering</text>
+
+    <text x="56" y="288" class="lbl">SPECIAL TRAIT</text>
+    <text x="196" y="288" class="val" font-size="15">Builds the AI tooling the team runs on</text>
+
+    <!-- divider -->
+    <line x1="560" y1="44" x2="560" y2="290" stroke="#e8873a" stroke-opacity=".25"/>
+
+    <!-- right: playing style -->
+    <text x="610" y="58" class="head">PLAYING STYLE · 2026</text>
+
+    <g>
+      <text x="610" y="110" class="lbl">CODE REVIEW</text>
+      <text x="1140" y="112" class="num" text-anchor="end">58<tspan font-size="16" fill="#c9b48a">%</tspan></text>
+      <rect x="610" y="122" width="530" height="6" rx="3" fill="#ffffff" fill-opacity=".06"/>
+      <rect x="610" y="122" width="307" height="6" rx="3" fill="url(#bar)" class="fill"/>
+    </g>
+    <g>
+      <text x="610" y="164" class="lbl">COMMITS</text>
+      <text x="1140" y="166" class="num" text-anchor="end">22<tspan font-size="16" fill="#c9b48a">%</tspan></text>
+      <rect x="610" y="176" width="530" height="6" rx="3" fill="#ffffff" fill-opacity=".06"/>
+      <rect x="610" y="176" width="117" height="6" rx="3" fill="url(#bar)" class="fill d1"/>
+    </g>
+    <g>
+      <text x="610" y="218" class="lbl">PULL REQUESTS</text>
+      <text x="1140" y="220" class="num" text-anchor="end">20<tspan font-size="16" fill="#c9b48a">%</tspan></text>
+      <rect x="610" y="230" width="530" height="6" rx="3" fill="#ffffff" fill-opacity=".06"/>
+      <rect x="610" y="230" width="106" height="6" rx="3" fill="url(#bar)" class="fill d2"/>
+    </g>
+
+    <text x="610" y="286" class="sub" font-size="16">More playmaker than striker. Issues opened: 0. Just fixes them.</text>
+
+    <rect x="1" y="1" width="1198" height="328" rx="17" fill="none" stroke="#e8873a" stroke-opacity=".25" stroke-width="2"/>
+  </g>
+</svg>
